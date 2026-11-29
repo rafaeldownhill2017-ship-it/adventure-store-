@@ -40,7 +40,7 @@ export const Hilux2: React.FC = () => {
   const T = [0, T1, T2, T3, T4, T5];
   const fim = c.fim + 3;
   const cam = (i: number, y: number, z: number, ly: number): [V3, V3] => [[S[i][0], y, z], [S[i][0], ly, 0]];
-  const poses: [V3, V3][] = [cam(0, 1.0, 4.4, 0.78), cam(1, 1.0, 4.4, 0.78), cam(2, 1.3, 6.2, 0.5), cam(3, 1.2, 4.6, 0.6), cam(4, 1.3, 7.0, 0.5), cam(5, 1.4, 5.2, 0.7)];
+  const poses: [V3, V3][] = [cam(0, 1.0, 4.4, 0.62), cam(1, 1.0, 4.4, 0.62), cam(2, 1.3, 6.2, 0.5), cam(3, 1.2, 4.6, 0.42), cam(4, 1.3, 6.0, 0.36), cam(5, 1.4, 5.2, 0.7)];
   const K: Key[] = [];
   T.forEach((t0, i) => {
     const t1 = i < T.length - 1 ? T[i + 1] : fim;
@@ -54,7 +54,7 @@ export const Hilux2: React.FC = () => {
   const g = (t0: number, d = 1.0) => ease.out(p(t, t0, d));
 
   const cards: { de: number; ate: number; titulo: string; valor: string; cor?: string; tinta?: string }[] = [
-    { de: -0.6, ate: T1 - 0.2, titulo: "HILUX SRV 4x4 DIESEL AUTOMÁTICA", valor: "Brasil × Argentina × Paraguai", cor: C.destaque },
+    { de: -0.6, ate: T1 - 0.2, titulo: "HILUX SRV 4x4 AT · ARGENTINA É MAIS BARATA", valor: "≈ R$ 31.600", cor: C.destaque },
     { de: T1 + 0.1, ate: c.trezentos - 0.3, titulo: "BRASIL · TABELA SRV 2026", valor: "preço oficial" },
     { de: c.trezentos - 0.2, ate: T2 - 0.2, titulo: "BRASIL · TABELA SRV 2026", valor: "R$ 314.690", cor: "#ff5a4e", tinta: "#ffffff" },
     { de: T2 + 0.1, ate: c.setenta - 0.3, titulo: "ARGENTINA · LISTA SRV 4x4 AT", valor: "em pesos", cor: C.destaque },
@@ -86,7 +86,7 @@ export const Hilux2: React.FC = () => {
               <Picape p={[0, TOPO_PEDESTAL + 0.02, 0]} s={0.9 * mola(0.0, 220, 12)} />
             </group>
             <Placa nome="FEITA NA" val="ARGENTINA" x={-0.1} />
-            <Bandeira p={[0.62, 0.15, 0.2]} pais="AR" s={0.45 * mola(c.feita - 0.1, 220, 12)} t={t} />
+            <Bandeira p={[0.42, 0.15, 0.2]} pais="AR" s={0.45 * mola(c.feita - 0.1, 220, 12)} t={t} />
           </group>
         ) : null}
 
@@ -125,7 +125,7 @@ export const Hilux2: React.FC = () => {
           <group position={S[3]}>
             <Maco p={[0, 0, 0.2]} n={19.5 * g(T3, 1.6)} s={1.0} h={0.022} cor="#5fae5a" />
             <group scale={mola(c.vinte - 0.3, 220, 12)}>
-              <PlanoTexto linhas={[["19,5 SALÁRIOS", 1, "#ffffff"]]} fundo="#1f7a42" tam={[0.9, 0.13]} p={[0, 0.65, 0.5]} px={[800, 120]} />
+              <PlanoTexto linhas={[["19,5 SALÁRIOS", 1, "#14211d"]]} fundo="#ffcf3a" tam={[0.9, 0.13]} p={[0, 0.65, 0.5]} px={[800, 120]} />
             </group>
           </group>
         ) : null}
@@ -152,7 +152,7 @@ export const Hilux2: React.FC = () => {
         {/* 5: CTA */}
         {em(5) ? (
           <group position={S[5]}>
-            <Boneco url="personagens/character-male-a" p={[0, 0.1, 0.5]} altura={0.9} anim="idle" tAnim={t} s={mola(T5, 220, 12)} />
+            <Boneco url="personagens/character-male-a" p={[0, 0.4, 0.5]} altura={0.8} anim="idle" tAnim={t} s={mola(T5, 220, 12)} />
             <group scale={mola(T5 + 0.1, 200, 12)}>
               <PlanoTexto linhas={[["IMPOSTO OU MARGEM?", 1, "#ffffff"]]} fundo="#10331f" tam={[1.1, 0.16]} p={[0, 1.1, 0.3]} px={[940, 140]} />
             </group>
