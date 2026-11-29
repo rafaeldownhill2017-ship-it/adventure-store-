@@ -67,7 +67,7 @@ export const Hilux2: React.FC = () => {
     { de: c.cinquenta - 0.2, ate: c.trez2 - 0.3, titulo: "PARAGUAI · ANÚNCIO À VISTA", valor: "US$ 53.500" },
     { de: c.trez2 - 0.2, ate: c.imposto - 0.3, titulo: "PARAGUAI EM REAIS (US$ 1 = R$ 5,93)", valor: "≈ R$ 317 mil", cor: "#ff5a4e", tinta: "#ffffff" },
     { de: c.imposto - 0.2, ate: T5 - 0.2, titulo: "IMPOSTO, MARGEM, ANO E VERSÃO", valor: "mudam de país pra país" },
-    { de: T5 + 0.1, ate: c.comenta + 1.6, titulo: "POR QUE A PICAPE FEITA LÁ CUSTA MENOS LÁ?", valor: "imposto ou margem? 👇", cor: C.destaque },
+    { de: T5 + 0.1, ate: c.comenta + 1.6, titulo: "A HILUX PRODUZIDA LÁ CUSTA MENOS LÁ?", valor: "imposto ou margem? 👇", cor: C.destaque },
     { de: c.fim - 1.5, ate: 99, titulo: "QUER FAZER VÍDEOS ASSIM?", valor: "link na bio 👆", cor: C.destaque },
   ];
 
@@ -153,9 +153,6 @@ export const Hilux2: React.FC = () => {
         {em(5) ? (
           <group position={S[5]}>
             <Boneco url="personagens/character-male-a" p={[0, 0.4, 0.5]} altura={0.8} anim="idle" tAnim={t} s={mola(T5, 220, 12)} />
-            <group scale={mola(T5 + 0.1, 200, 12)}>
-              <PlanoTexto linhas={[["IMPOSTO OU MARGEM?", 1, "#ffffff"]]} fundo="#10331f" tam={[1.1, 0.16]} p={[0, 1.1, 0.3]} px={[940, 140]} />
-            </group>
           </group>
         ) : null}
       </PalcoCor>
