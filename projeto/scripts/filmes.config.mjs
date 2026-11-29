@@ -706,8 +706,8 @@ export const filmes = [
     calibrar: true,
     cauda: 1.8,
     cues: {
-      feita: "feita",
-      srv: "SRV:",
+      produzida: "produzida",
+      srv: ["SRV", 2],
       trezentos: "trezentos",
       argentina: ["Argentina", 2],
       setenta: "setenta",

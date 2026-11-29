@@ -61,7 +61,7 @@ export const Hilux2: React.FC = () => {
     { de: c.setenta - 0.2, ate: c.dolar - 0.3, titulo: "ARGENTINA · LISTA (MAR–AGO/2026)", valor: "$ 76.381.000" },
     { de: c.dolar - 0.2, ate: c.moeda - 0.3, titulo: "NO DÓLAR OFICIAL (BNA $ 1.600, 20/11)", valor: "≈ US$ 47,7 mil" },
     { de: c.moeda - 0.2, ate: T3 - 0.2, titulo: "ARGENTINA EM REAIS (US$ 1 = R$ 5,93, 19/11)", valor: "≈ R$ 283 mil", cor: "#2a9a5a", tinta: "#ffffff" },
-    { de: T3 + 0.1, ate: c.vinte - 0.3, titulo: "NA ARGENTINA, A MESMA VERSÃO", valor: "− R$ 31.600", cor: "#2a9a5a", tinta: "#ffffff" },
+    { de: T3 + 0.1, ate: c.vinte - 0.3, titulo: "LISTA ARGENTINA DA SRV, EM REAIS", valor: "− R$ 31.600", cor: "#2a9a5a", tinta: "#ffffff" },
     { de: c.vinte - 0.2, ate: T4 - 0.2, titulo: "DIFERENÇA EM SALÁRIOS MÍNIMOS (R$ 1.621)", valor: "≈ 19,5", cor: C.destaque },
     { de: T4 + 0.1, ate: c.cinquenta - 0.3, titulo: "PARAGUAI · ANÚNCIO 0 KM (MODELO 2024)", valor: "em dólares", cor: C.destaque },
     { de: c.cinquenta - 0.2, ate: c.trez2 - 0.3, titulo: "PARAGUAI · ANÚNCIO À VISTA", valor: "US$ 53.500" },
@@ -85,8 +85,8 @@ export const Hilux2: React.FC = () => {
             <group rotation={[0, Math.sin(t * 0.8) * 0.4 - 0.5, 0]}>
               <Picape p={[0, TOPO_PEDESTAL + 0.02, 0]} s={0.9 * mola(0.0, 220, 12)} />
             </group>
-            <Placa nome="FEITA NA" val="ARGENTINA" x={-0.1} />
-            <Bandeira p={[0.42, 0.15, 0.2]} pais="AR" s={0.45 * mola(c.feita - 0.1, 220, 12)} t={t} />
+            <Placa nome="PRODUZIDA NA" val="ARGENTINA" x={-0.1} />
+            <Bandeira p={[0.42, 0.15, 0.2]} pais="AR" s={0.45 * mola(c.produzida - 0.1, 220, 12)} t={t} />
           </group>
         ) : null}
 
