@@ -33,12 +33,14 @@ import dFazenda3 from "./data/fazenda3.json";
 import dHilux1 from "./data/hilux1.json";
 import dHilux2 from "./data/hilux2.json";
 import dPicanha1 from "./data/picanha1.json";
+import dMatsen1 from "./data/matsen1.json";
 import dLibertadores1 from "./data/libertadores1.json";
 import { Fazenda2 } from "./films/Fazenda2";
 import { Fazenda3 } from "./films/Fazenda3";
 import { Hilux1 } from "./films/Hilux1";
 import { Hilux2 } from "./films/Hilux2";
 import { Picanha1 } from "./films/Picanha1";
+import { Matsen1 } from "./films/Matsen1";
 import { Libertadores1 } from "./films/Libertadores1";
 import { Fazenda1 } from "./films/Fazenda1";
 import { Rato1 } from "./films/Rato1";
@@ -89,6 +91,7 @@ const filmes = [
   { id: "fazenda1", data: dFazenda1 as Timeline, C: filme(dFazenda1 as Timeline, Fazenda1) },
   { id: "hilux2", data: dHilux2 as Timeline, C: filme(dHilux2 as Timeline, Hilux2) },
   { id: "hilux1", data: dHilux1 as Timeline, C: filme(dHilux1 as Timeline, Hilux1) },
+  { id: "matsen1", data: dMatsen1 as Timeline, C: filme(dMatsen1 as Timeline, Matsen1) },
   { id: "picanha1", data: dPicanha1 as Timeline, C: filme(dPicanha1 as Timeline, Picanha1) },
   { id: "fazenda3", data: dFazenda3 as Timeline, C: filme(dFazenda3 as Timeline, Fazenda3) },
   { id: "fazenda2", data: dFazenda2 as Timeline, C: filme(dFazenda2 as Timeline, Fazenda2) },

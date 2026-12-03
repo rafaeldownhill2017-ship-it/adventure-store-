@@ -6,6 +6,30 @@
 // Se a palavra não existir na narração, o script FALHA de propósito (melhor que um corte no lugar errado).
 export const filmes = [
   {
+    id: "matsen1",
+    vozes: ["36rVQA1AOIPwpA3Hg1tC"], // Matheus 1,0× · MATSEN propaganda (Tarefa A) · texto aprovado 03/12
+    preRoll: 1.8,
+    calibrar: true,
+    cauda: 2.6,
+    cues: {
+      toda: "Toda",
+      detalhe: "detalhe.",
+      pintura: "Pintura",
+      textura: "Textura",
+      pedras: "Pedras",
+      rolo: "rolo.",
+      textura2: ["Textura", 2],
+      lisa: "lisa.",
+      pintura2: ["Pintura", 2],
+      cimento: "Cimento",
+      matsen: "MATSEN.",
+      projeto: ["projeto", 2],
+      ultima: "última",
+      peca: "Peça",
+      fim: "direct.",
+    },
+  },
+  {
     id: "exemplo",
     vozes: ["COLE_AQUI_O_ID_DA_VOZ"], // ordem de preferência; use o mesmo id de narracao/roteiros.json
     preRoll: 0.7, // silêncio antes da primeira palavra (s)

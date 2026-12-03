@@ -1,0 +1,196 @@
+{
+ "id": "matsen1",
+ "voz": "36rVQA1AOIPwpA3Hg1tC",
+ "preRoll": 1.8,
+ "duracao": 20.793,
+ "fimVoz": 18.193,
+ "cues": {
+  "toda": 1.888,
+  "detalhe": 4.747,
+  "pintura": 5.819,
+  "textura": 6.989,
+  "pedras": 8.449,
+  "rolo": 10.486,
+  "textura2": 9.718,
+  "lisa": 11.5,
+  "pintura2": 11.02,
+  "cimento": 12.077,
+  "matsen": 13.47,
+  "projeto": 14.54,
+  "ultima": 15.337,
+  "peca": 16.453,
+  "fim": 17.909
+ },
+ "palavras": [
+  {
+   "w": "Toda",
+   "start": 1.888,
+   "end": 2.048
+  },
+  {
+   "w": "obra",
+   "start": 2.128,
+   "end": 2.448
+  },
+  {
+   "w": "começa",
+   "start": 2.496,
+   "end": 2.768
+  },
+  {
+   "w": "num",
+   "start": 2.808,
+   "end": 2.928
+  },
+  {
+   "w": "projeto.",
+   "start": 3.008,
+   "end": 3.888
+  },
+  {
+   "w": "E",
+   "start": 3.92,
+   "end": 4.04
+  },
+  {
+   "w": "termina",
+   "start": 4.074,
+   "end": 4.36
+  },
+  {
+   "w": "num",
+   "start": 4.44,
+   "end": 4.68
+  },
+  {
+   "w": "detalhe.",
+   "start": 4.747,
+   "end": 5.56
+  },
+  {
+   "w": "Pintura",
+   "start": 5.819,
+   "end": 6.179
+  },
+  {
+   "w": "em",
+   "start": 6.206,
+   "end": 6.259
+  },
+  {
+   "w": "geral.",
+   "start": 6.326,
+   "end": 6.979
+  },
+  {
+   "w": "Textura",
+   "start": 6.989,
+   "end": 7.325
+  },
+  {
+   "w": "projetada.",
+   "start": 7.382,
+   "end": 8.325
+  },
+  {
+   "w": "Pedras",
+   "start": 8.449,
+   "end": 8.819
+  },
+  {
+   "w": "naturais.",
+   "start": 8.872,
+   "end": 9.459
+  },
+  {
+   "w": "Textura",
+   "start": 9.718,
+   "end": 10.326
+  },
+  {
+   "w": "de",
+   "start": 10.353,
+   "end": 10.406
+  },
+  {
+   "w": "rolo.",
+   "start": 10.486,
+   "end": 10.886
+  },
+  {
+   "w": "Pintura",
+   "start": 11.02,
+   "end": 11.46
+  },
+  {
+   "w": "lisa.",
+   "start": 11.5,
+   "end": 12.1
+  },
+  {
+   "w": "Cimento",
+   "start": 12.077,
+   "end": 12.517
+  },
+  {
+   "w": "queimado.",
+   "start": 12.537,
+   "end": 13.077
+  },
+  {
+   "w": "MATSEN.",
+   "start": 13.47,
+   "end": 14.45
+  },
+  {
+   "w": "Do",
+   "start": 14.347,
+   "end": 14.48
+  },
+  {
+   "w": "projeto",
+   "start": 14.54,
+   "end": 14.96
+  },
+  {
+   "w": "à",
+   "start": 15.12,
+   "end": 15.28
+  },
+  {
+   "w": "última",
+   "start": 15.337,
+   "end": 15.68
+  },
+  {
+   "w": "demão.",
+   "start": 15.72,
+   "end": 16.28
+  },
+  {
+   "w": "Peça",
+   "start": 16.453,
+   "end": 16.72
+  },
+  {
+   "w": "seu",
+   "start": 16.76,
+   "end": 16.88
+  },
+  {
+   "w": "orçamento",
+   "start": 16.933,
+   "end": 17.44
+  },
+  {
+   "w": "pelo",
+   "start": 17.52,
+   "end": 17.84
+  },
+  {
+   "w": "direct.",
+   "start": 17.909,
+   "end": 18.193
+  }
+ ]
+}
