@@ -24,6 +24,7 @@ import { type ConfigNegocio, fazNegocio } from "./films/Negocio";
 import dVendaKit1 from "./data/vendakit1.json";
 import dMasterStf from "./data/masterstf.json";
 import dNatal13 from "./data/natal13.json";
+import dJaneiro1 from "./data/janeiro1.json";
 import dPicape1 from "./data/picape1.json";
 import dBoi1 from "./data/boi1.json";
 import dRato1 from "./data/rato1.json";
@@ -47,6 +48,7 @@ import { Rato1 } from "./films/Rato1";
 import { Boi1 } from "./films/Boi1";
 import { Picape1 } from "./films/Picape1";
 import { Natal13 } from "./films/Natal13";
+import { Janeiro1 } from "./films/Janeiro1";
 import { MasterStf } from "./films/MasterStf";
 import { VendaKit1 } from "./films/VendaKit1";
 import dGta4 from "./data/gta4.json";
@@ -85,6 +87,7 @@ const filmes = [
   { id: "vendakit1", data: dVendaKit1 as Timeline, C: filme(dVendaKit1 as Timeline, VendaKit1) },
   { id: "masterstf", data: dMasterStf as Timeline, C: filme(dMasterStf as Timeline, MasterStf) },
   { id: "natal13", data: dNatal13 as Timeline, C: filme(dNatal13 as Timeline, Natal13) },
+  { id: "janeiro1", data: dJaneiro1 as Timeline, C: filme(dJaneiro1 as Timeline, Janeiro1) },
   { id: "picape1", data: dPicape1 as Timeline, C: filme(dPicape1 as Timeline, Picape1) },
   { id: "boi1", data: dBoi1 as Timeline, C: filme(dBoi1 as Timeline, Boi1) },
   { id: "rato1", data: dRato1 as Timeline, C: filme(dRato1 as Timeline, Rato1) },
