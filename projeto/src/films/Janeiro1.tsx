@@ -54,14 +54,14 @@ const Envelope13: React.FC<{ p: V3; rot?: V3; s?: number; cheio?: number; cadead
       <B s={[0.52, 0.34, 0.03]} p={[0, 0.17, 0]} cor="#f4ecd8" />
       <PlanoTexto linhas={[["13º", 1.4, "#1d2230"], ["SALÁRIO", 0.7, "#8a6a2a"]]} fundo={null} tam={[0.44, 0.24]} p={[0, 0.17, 0.017]} px={[520, 280]} />
       {cadeado > 0.01 ? (
-        <group position={[0.18, 0.06, 0.05]} scale={ease.back(clamp01(cadeado)) * 1.0}>
+        <group position={[0.18, 0.06, 0.05]} scale={clamp01(cadeado)}>
           <mesh position={[0, 0.07, 0]}>
             <torusGeometry args={[0.045, 0.012, 8, 20, Math.PI]} />
             <meshStandardMaterial color="#8a929e" metalness={0.6} roughness={0.3} />
           </mesh>
           <B s={[0.13, 0.1, 0.04]} p={[0, 0.02, 0]} cor="#c9a227" />
-          <group position={[-0.18, 0.47, 0.01]}>
-            <PlanoTexto linhas={[["DÍVIDAS", 1, "#ffffff"]]} fundo={VERMELHO} tam={[0.4, 0.12]} px={[420, 130]} />
+          <group position={[-0.25, 0.04, 0.0]}>
+            <PlanoTexto linhas={[["DÍVIDAS", 1, "#ffffff"]]} fundo={VERMELHO} tam={[0.34, 0.1]} px={[420, 130]} />
           </group>
         </group>
       ) : null}
@@ -194,7 +194,7 @@ export const Janeiro1: React.FC = () => {
               const k = queda(i);
               if (k <= 0) return null;
               const x = -0.54 + i * 0.36;
-              return <Boleto key={b.titulo} p={[x, TOPO_MESA + lerp(1.4, 0.0, k), 0.22 + i * 0.02]} rot={[-0.25, (hash(i) - 0.5) * 0.25, (hash(i + 3) - 0.5) * 0.12 * (1 - k)]} s={0.6} titulo={b.titulo} cor={b.cor} />;
+              return <Boleto key={b.titulo} p={[x, TOPO_MESA + lerp(0.8, 0.0, k), 0.22 + i * 0.02]} rot={[-0.25, (hash(i) - 0.5) * 0.25, (hash(i + 3) - 0.5) * 0.12 * (1 - k)]} s={0.6} titulo={b.titulo} cor={b.cor} />;
             })}
           </group>
         ) : null}
